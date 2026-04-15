@@ -28,3 +28,33 @@ for(let i=1; i<=8; i++;  i=i+1){
 
 //7:
 for(let i=1; i<=15; i+i){console.log(i);}
+
+
+
+/////////////atividades com if/////////////
+
+// 11: verifique se o numero 15 é positivo e exiba uma mensagem
+let numero =15;
+if(){
+    console.log(`${numero}é positivo`);
+}else{
+    console.log(`${numero}é negtaivo `);
+}
+
+// 12:
+let idade=17;
+if(idade>18){
+console.log('maior de idade ');
+}else{
+    console.log('maenor de idade');
+}
+//14 
+let nota =7.5;
+if(nota>=6){
+console.log('aprovado');
+
+}else{console.log('reprovado');}
+
+//15:
+let num=8;
+if(num.)
